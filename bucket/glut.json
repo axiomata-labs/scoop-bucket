@@ -1,17 +1,17 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "description": "Coding agent for the terminal that runs every command in an OS sandbox",
     "homepage": "https://glut-ai.com",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-x86_64-pc-windows-msvc.zip",
-            "hash": "4cf40a27b796544ac0515a8afbcc46c2452b93368af402293adc43cfd49bfcff",
+            "url": "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-x86_64-pc-windows-msvc.zip",
+            "hash": "0ec938ae2996b23409de8333e31f48cefb8ec39a98ebfc9136d02d46c7761248",
             "extract_dir": "glut-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-aarch64-pc-windows-msvc.zip",
-            "hash": "8154cd89fe2f63e6a6709e083cb1edda933a9b4f48782e2f07c350d84094218d",
+            "url": "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-aarch64-pc-windows-msvc.zip",
+            "hash": "f8df2de9bc7513af3c7fce5dabca06721220aebed8ca995fe95b3f2c7599d9f0",
             "extract_dir": "glut-aarch64-pc-windows-msvc"
         }
     },
