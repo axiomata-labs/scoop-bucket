@@ -1,18 +1,18 @@
 {
-    "version": "0.6.0",
+    "version": "0.6.1",
     "description": "Desktop window of Glut, the coding agent with an OS sandbox",
     "homepage": "https://glut-ai.com",
     "license": "MIT|Apache-2.0,OFL-1.1",
     "depends": "glut",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-window-x86_64-pc-windows-msvc.zip",
-            "hash": "25d3868d0845e00c140a87687d9ffcb3de4bbabe4773377022893d5c5fc814ff",
+            "url": "https://github.com/axiomata-labs/glut/releases/download/v0.6.1/glut-window-x86_64-pc-windows-msvc.zip",
+            "hash": "b9d39cb84a518bd7925a1c90b8e45c3bb5d084a589086410ce35dec2c1b961ce",
             "extract_dir": "glut-window-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-window-aarch64-pc-windows-msvc.zip",
-            "hash": "2d06185c6d14a63f9dceb4eb8c875a17c58be14d2a24173bb893fc919f172c8b",
+            "url": "https://github.com/axiomata-labs/glut/releases/download/v0.6.1/glut-window-aarch64-pc-windows-msvc.zip",
+            "hash": "27f89c01d5317148415d0d385df75d0dcb8b192d287ea63b623a60ae8708264a",
             "extract_dir": "glut-window-aarch64-pc-windows-msvc"
         }
     },
